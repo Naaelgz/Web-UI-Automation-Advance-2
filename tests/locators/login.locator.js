@@ -8,7 +8,7 @@ const LoginLocators = {
     passwordInput: By.id("password"),
     loginButton: By.id("login-button"),
     shoppingCart: By.xpath("//*[@data-test='shopping-cart-link']"),
-    errorMessage: By.css("//*[(@data-test='error-button')]"),
+    errorMessage: By.css("[data-test='error']"),
     }
 };
 

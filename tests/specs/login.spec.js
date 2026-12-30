@@ -25,7 +25,7 @@ describe("Open Sauce Demo", function () {
         await login.inputUsername("standard_user");
         await login.inputPassword("secret_sauce");
         await login.clickLoginButton();
-        await login.isShoppongCartDisplayed();
+        await login.isShoppingCartDisplayed();
 
         await screenshot.fullScreenshot("login_standard_user");
     });
@@ -34,7 +34,7 @@ describe("Open Sauce Demo", function () {
         await login.inputUsername("performance_glitch_user");
         await login.inputPassword("secret_sauce");
         await login.clickLoginButton();
-        await login.isShoppongCartDisplayed();
+        await login.isShoppingCartDisplayed();
 
         await screenshot.elementScreenshot(By.xpath("//*[@data-test='shopping-cart-link']"), "login_glitch_user");
     });

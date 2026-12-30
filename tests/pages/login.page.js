@@ -32,15 +32,14 @@ class LoginPage {
         await loginButton.click();
     }
 
-    async isShoppongCartDisplayed() {
+    async isShoppingCartDisplayed() {
         const shoppingCart = await this.driver.findElement(loginLocators.selectors.shoppingCart);
         return await shoppingCart.isDisplayed();
     }
 
     async getErrorMessage() {
-        await this.driver.wait(until.elementLocated(loginLocators.selectors.errorMessage), 60000);
-        const errorMessage = await this.driver.getTitle();
-        assert.strictEqual(errorMessage, "Epic sadface: Username and password do not match any user in this service"); 
+        const error = await this.driver.wait(until.elementLocated(loginLocators.selectors.errorMessage), 60000);
+        return await error.getText();
     }
 }
 
